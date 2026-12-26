@@ -8,8 +8,8 @@
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** 48 ms
-- **Memory:** 19.2 MB
+- **Runtime:** 50 ms
+- **Memory:** 19 MB
 
 ---
 
