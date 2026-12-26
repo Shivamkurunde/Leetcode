@@ -192,7 +192,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Rotate String
 - [ ] First Palindromic String
 - [ ] Reverse Only Letters
-- [x] [Reverse Vowels of a String](./Python/Easy/Reverse Vowels of a String/)
+- [x] [Reverse Vowels of a String](./Python/Easy/345. Reverse Vowels of a String/)
 - [ ] Longest Substring Without Repeating Characters
 - [ ] Jewels and Stones
 - [ ] Find the Difference
