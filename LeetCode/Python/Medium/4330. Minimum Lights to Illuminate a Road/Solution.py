@@ -7,7 +7,6 @@ class Solution:
         if n == 0:
             return 0
 
-        # 1. Vectorized difference array
         idx = np.flatnonzero(arr > 0)
         if idx.size == 0:
             return (n + 2) // 3
@@ -20,11 +19,10 @@ class Solution:
         np.add.at(diff, left, 1)
         np.add.at(diff, right, -1)
 
-        # 2. Vectorized prefix sum -> boolean mask of dark positions (with 0 sentinels)
         dark = np.zeros(n + 2, dtype=np.int8)
         dark[1:-1] = np.cumsum(diff[:-1]) == 0
 
-        # 3. Find starts and ends of contiguous dark runs
+        
         edges = np.diff(dark)
         starts = np.flatnonzero(edges == 1)
         ends = np.flatnonzero(edges == -1)
