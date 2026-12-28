@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 4 / 238 (1.7%)
+- **Completed:** 5 / 238 (2.1%)
 
 ---
 
@@ -181,7 +181,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Reverse Prefix of Word
 - [x] [Reverse Words in a String](./C++/Medium/151. Reverse Words in a String/)
 - [ ] Length of Last Word
-- [ ] Reverse Words in a String III
+- [x] [Reverse Words in a String III](./Python/Easy/Reverse Words in a String III/)
 - [ ] Sorting the Sentence
 - [ ] Faulty Keyboard
 - [ ] License Key Formatting
