@@ -8,7 +8,7 @@
 Database
 
 ### 🚀 Performance
-- **Runtime:** 459 ms
+- **Runtime:** 611 ms
 - **Memory:** 0B
 
 ---
