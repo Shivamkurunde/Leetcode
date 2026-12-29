@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 💡 Tags
 Array, Dynamic Programming, Bit Manipulation, Graph Theory, Topological Sort, Bitmask
 
 ### 🚀 Performance
-- **Runtime:** 5954 ms
-- **Memory:** 185.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
