@@ -8,8 +8,8 @@
 Array, Two Pointers, Bit Manipulation, Matrix, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 19.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
