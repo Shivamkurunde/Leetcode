@@ -8,8 +8,8 @@
 Array, Hash Table, String, Counting
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 19.5 MB
+- **Runtime:** 3 ms
+- **Memory:** 19.2 MB
 
 ---
 
