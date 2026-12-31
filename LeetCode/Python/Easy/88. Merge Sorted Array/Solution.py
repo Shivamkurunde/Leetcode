@@ -1,18 +1,20 @@
 class Solution:
     def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
-        d = {}
-        for x in nums1[:m]:
-            d[x] = d.get(x,0)+1
+            k = m+n-1
+            i = m-1
+            j = n-1
+            while j > -1:
+                if i > -1 and nums1[i] > nums2[j]:
+                    nums1[k] = nums1[i]
+                    i -= 1
 
-        for x in nums2[:n]:
-            d[x] = d.get(x,0)+1
-            
-        idx = 0
-        for key in sorted(d.keys()):
-            t = d[key]
-            while t != 0:
-                nums1[idx] = key
-                t -= 1
-                idx += 1
-            
+                else:
+                    nums1[k] = nums2[j]
+                    j -= 1  
+                
+                k -= 1
+
+
+
+        
         
