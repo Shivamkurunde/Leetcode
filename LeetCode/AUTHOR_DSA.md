@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 10 / 238 (4.2%)
+- **Completed:** 11 / 238 (4.6%)
 
 ---
 
@@ -191,7 +191,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Valid Palindrome
 - [ ] Rotate String
 - [ ] First Palindromic String
-- [ ] Reverse Only Letters
+- [x] [Reverse Only Letters](./Python/Easy/953. Reverse Only Letters/)
 - [x] [Reverse Vowels of a String](./Python/Easy/345. Reverse Vowels of a String/)
 - [ ] Longest Substring Without Repeating Characters
 - [ ] Jewels and Stones
