@@ -5,6 +5,7 @@ class Solution:
 
         res = list(s1 & s2)
         if len(res) >= 1:
+            res.sort()
             return res[0]
 
         return -1
