@@ -8,8 +8,8 @@
 Array, Hash Table, Two Pointers, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** 17 ms
-- **Memory:** 45 MB
+- **Runtime:** 9 ms
+- **Memory:** 38.1 MB
 
 ---
 
