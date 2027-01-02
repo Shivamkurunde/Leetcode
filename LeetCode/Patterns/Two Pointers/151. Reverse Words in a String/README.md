@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/reverse-words-in-a-string/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 11.2 MB
+- **Runtime:** 1 ms
+- **Memory:** 19.6 MB
 
 ---
 
